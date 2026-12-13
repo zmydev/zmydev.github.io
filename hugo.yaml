@@ -46,8 +46,8 @@ params:
     - articles
 
   assets:
-    favicon: "/images/favicon.jpg"
-    apple_touch_icon: "/images/favicon.jpg"
+    favicon: "/images/favicon.png"
+    apple_touch_icon: "/images/favicon.png"
     disableHLJS: true
 
   label:
